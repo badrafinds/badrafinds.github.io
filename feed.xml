@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T16:27:00Z</updated>
+<updated>2026-12-29T17:32:00Z</updated>
+<entry>
+<title>Keep-priced-for dwell in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/e08046e"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/e08046e</id>
+<updated>2026-12-29T17:32:00Z</updated>
+<summary>A charged flap score now dwells at full price for return-window/4 before it decays, so a quick return cannot wait out its penalty. 817 tests, 47 tools, 75 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Missing-sense ignorance mass in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/f27e7d6"/>
