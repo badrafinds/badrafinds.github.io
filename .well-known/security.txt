@@ -1,0 +1,4 @@
+Contact: https://github.com/badrafinds
+Expires: 2027-12-29T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://badrafinds.github.io/.well-known/security.txt
