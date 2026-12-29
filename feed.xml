@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T18:32:00Z</updated>
+<updated>2026-12-29T19:27:00Z</updated>
+<entry>
+<title>Two-half-life decay in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/72bc9b1"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/72bc9b1</id>
+<updated>2026-12-29T19:27:00Z</updated>
+<summary>Flap score now decays on two half-lives: seeding returns decay fast, idle time slow. Plus a CITATION.cff version guard so citation metadata cannot drift from the release. 831 tests, 47 tools, 77 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Per-claim vacuity attribution in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/cd45136"/>
