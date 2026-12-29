@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T10:32:00Z</updated>
+<updated>2026-12-29T12:32:00Z</updated>
+<entry>
+<title>Ticket decay in siraj-senses admission</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/ae42891"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/ae42891</id>
+<updated>2026-12-29T12:32:00Z</updated>
+<summary>Probation waiver strength now decays with a half-life of hangover/2, so a late second turn must win almost outright (example 69); half-open probe credit landed in example 68. 774 tests, 45 tools. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Challenger probation in siraj-senses admission</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/90c3a6b"/>
