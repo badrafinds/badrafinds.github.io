@@ -1,0 +1,16 @@
+{
+  "name": "Badra Finds",
+  "short_name": "Badra Finds",
+  "description": "Modest capsule ideas, colour maps and everyday styling notes by Badra Siraj.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#5b2333",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
