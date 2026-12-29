@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T12:32:00Z</updated>
+<updated>2026-12-29T13:27:00Z</updated>
+<entry>
+<title>One-cut-per-round flap penalty in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/76b25d1"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/76b25d1</id>
+<updated>2026-12-29T13:27:00Z</updated>
+<summary>Flap penalty is now charged once per return round, so a burst of flips cannot stack straight to the cap (example 70). 781 tests, 45 tools, 70 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Ticket decay in siraj-senses admission</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/ae42891"/>
