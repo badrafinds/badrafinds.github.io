@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T20:32:00Z</updated>
+<updated>2026-12-29T21:32:00Z</updated>
+<entry>
+<title>Cause-tagged flap components in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/7320c59"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/7320c59</id>
+<updated>2026-12-29T21:32:00Z</updated>
+<summary>Flap score now splits by cause: the probe-reopen component decays at the window half-life, ordinary flapping at window/2, and halving cuts ordinary first. 844 tests, 47 tools, 79 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Shapley sense credit in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/1a24b89"/>
