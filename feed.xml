@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T13:32:00Z</updated>
+<updated>2026-12-29T14:32:00Z</updated>
+<entry>
+<title>Single-clock waiver budget in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/7afbaff"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/7afbaff</id>
+<updated>2026-12-29T14:32:00Z</updated>
+<summary>Tenure fade and ticket decay now share one waiver budget, so the same elapsed second cannot buy relief twice. 790 tests, 45 tools, 71 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Packaging honesty in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/a109255"/>
