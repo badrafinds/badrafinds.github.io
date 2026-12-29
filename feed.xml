@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Badra Finds</title>
+<subtitle>Modest capsule ideas, colour maps and everyday styling notes by Badra Siraj.</subtitle>
+<link href="https://badrafinds.github.io/feed.xml" rel="self"/>
+<link href="https://badrafinds.github.io/"/>
+<id>https://badrafinds.github.io/feed.xml</id>
+<updated>2026-12-29T05:32:00Z</updated>
+<author><name>Badra Siraj</name></author>
+<entry>
+<title>siraj-senses v0.10.0</title>
+<link href="https://github.com/badrafinds/siraj-senses/releases/tag/v0.10.0"/>
+<id>https://github.com/badrafinds/siraj-senses/releases/tag/v0.10.0</id>
+<updated>2026-12-28T16:32:00Z</updated>
+<summary>Zero-model eyes, ears and documents for agents. 719 tests, 45 tools, 62 examples at latest commit.</summary>
+</entry>
+<entry>
+<title>Badra Finds hub live</title>
+<link href="https://badrafinds.github.io/"/>
+<id>https://badrafinds.github.io/#hub-live-2026-12-28</id>
+<updated>2026-12-28T07:32:00Z</updated>
+<summary>Home for Badra Finds: capsule ideas, colour maps and the siraj-senses build log.</summary>
+</entry>
+</feed>
