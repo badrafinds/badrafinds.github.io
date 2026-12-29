@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T21:32:00Z</updated>
+<updated>2026-12-29T22:27:00Z</updated>
+<entry>
+<title>Unique-credit/shared-pool ledger in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/f84cc37"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/f84cc37</id>
+<updated>2026-12-29T22:27:00Z</updated>
+<summary>Credit now splits into what one sense alone proves (leave-one-sense-out) versus overlap no single sense owns; pool-dominant scores are flagged instead of silently shared. 852 tests, 47 tools, 80 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Cause-tagged flap components in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/7320c59"/>
