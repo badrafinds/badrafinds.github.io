@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T17:32:00Z</updated>
+<updated>2026-12-29T18:32:00Z</updated>
+<entry>
+<title>Per-claim vacuity attribution in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/cd45136"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/cd45136</id>
+<updated>2026-12-29T18:32:00Z</updated>
+<summary>A missing sense now caps only the claims it could actually contradict, with a vacuity vector and cap_lift_sense naming what would lift the cap. 826 tests, 47 tools, 76 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Keep-priced-for dwell in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/e08046e"/>
