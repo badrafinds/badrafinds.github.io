@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T19:27:00Z</updated>
+<updated>2026-12-29T20:32:00Z</updated>
+<entry>
+<title>Shapley sense credit in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/1a24b89"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/1a24b89</id>
+<updated>2026-12-29T20:32:00Z</updated>
+<summary>Exact modality-coalition Shapley credit now attributes the uncapped fusion score across senses: riding-along senses are named, cooperation between senses is priced. 839 tests, 47 tools, 78 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Two-half-life decay in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/72bc9b1"/>
