@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T05:32:00Z</updated>
+<updated>2026-12-29T06:32:00Z</updated>
+<entry>
+<title>Fading Schmitt admission in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/179e53a"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/179e53a</id>
+<updated>2026-12-29T05:35:00Z</updated>
+<summary>Hysteresis margin fades with incumbent age, so a stale incumbent stops blocking a better newcomer. Example 63, 726 tests, 45 tools. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <author><name>Badra Siraj</name></author>
 <entry>
 <title>siraj-senses v0.10.0</title>
