@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T06:32:00Z</updated>
+<updated>2026-12-29T07:32:00Z</updated>
+<entry>
+<title>Flap-penalty margin and honest bad_events errors in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/ed21830"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/ed21830</id>
+<updated>2026-12-29T07:32:00Z</updated>
+<summary>Route-flap damping raises the soft-slot bar per flip (example 64), and fuse/journal now return a JSON bad_events error instead of a traceback on malformed input. 739 tests, 45 tools. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Fading Schmitt admission in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/179e53a"/>
