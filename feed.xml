@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T18:32:00+01:00</updated>
+<updated>2026-12-30T19:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: correlation ceiling — many labels, one witness</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/4308eca"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/4308eca</id>
+<updated>2026-12-30T19:32:00+01:00</updated>
+<summary>Many labels from one witness are still one witness: correlated readings now hit a ceiling instead of stacking into false confidence. Example 100 runs it end to end. 1004 tests, 48 tools, 100 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: repair escalation memory — huh? huh? huh? is not huh?</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/691991b"/>
