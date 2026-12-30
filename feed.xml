@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T17:32:00+01:00</updated>
+<updated>2026-12-30T18:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: repair escalation memory — huh? huh? huh? is not huh?</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/691991b"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/691991b</id>
+<updated>2026-12-30T18:32:00+01:00</updated>
+<summary>Conversation repair now remembers escalation: repeated huh? signals compound instead of resetting, so persistent confusion weighs more than a single blip. Example 99 runs it end to end. 997 tests, 48 tools, 99 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: witness diversity — one witness repeated is not many</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/0b207bc"/>
