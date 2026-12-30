@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-29T23:32:00Z</updated>
+<updated>2026-12-30T01:27:00+01:00</updated>
+<entry>
+<title>First-screen CI gate in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/0decec6"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/0decec6</id>
+<updated>2026-12-30T01:27:00+01:00</updated>
+<summary>The README first screen is now a tested surface: counts, links and claims are checked in CI, and warnings fail the build. 865 tests, 47 tools, 81 examples, CI green. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Workload-validated probe credit in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/5320b5c"/>
