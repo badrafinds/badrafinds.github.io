@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T16:27:00+01:00</updated>
+<updated>2026-12-30T17:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: witness diversity — one witness repeated is not many</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/0b207bc"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/0b207bc</id>
+<updated>2026-12-30T17:32:00+01:00</updated>
+<summary>Corroboration now checks witness diversity: the same witness repeated does not count as many independent witnesses. Example 98 runs it end to end. 990 tests, 48 tools, 98 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: repair grading — huh? is not who? is not uh-uh</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/8430845"/>
