@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T22:27:00+01:00</updated>
+<updated>2026-12-30T23:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: 1 of 3 is not 3 of 3 — partial evidence bills the remainder</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/dd154b5"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/dd154b5</id>
+<updated>2026-12-30T23:32:00+01:00</updated>
+<summary>Run 106: candidate-overlap weighted settlement. Offer confirmation was binary; now acceptance evidence is graded — repeat 1 of 3 candidate tokens and only that fraction settles, the remainder is charged. No evidence is not failed evidence; only partial evidence bills. With run 105 double-fault clawback. 1042 tests, 48 tools, 105 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: restricted-offer ledger — you mean X? risks a guess, uptake settles escrow</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/a86e64a"/>
