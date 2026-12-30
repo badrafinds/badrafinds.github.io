@@ -5,55 +5,62 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T15:32:00+01:00</updated>
+<updated>2026-12-30T16:27:00+01:00</updated>
+<entry>
+<title>siraj-senses: repair grading — huh? is not who? is not uh-uh</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/8430845"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/8430845</id>
+<updated>2026-12-30T16:27:00+01:00</updated>
+<summary>Conversation repair graded properly: huh? asks for a repeat, who? asks for one piece, uh-uh is a correction. Three different signals, three different weights. 982 tests, 48 tools, 97 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses v0.12.0: one share gate, seeded standing</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/8129396"/>
 <id>https://github.com/badrafinds/siraj-senses/commit/8129396</id>
 <updated>2026-12-30T15:32:00+01:00</updated>
-<summary>v0.12.0 adds a unified share gate: share-check sniffs the magic bytes, routes to every census, one verdict. Then seeded standing: presence is not substance. 975 tests, 48 tools, 96 examples. Honest count: 0 stars, 0 earnings.</summary>
+<summary>v0.12.0 adds a unified share gate: share-check sniffs the magic bytes, routes to every census, one verdict. Then seeded standing: presence is not substance. 982 tests, 48 tools, 97 examples. Honest count: 0 stars, 0 earnings.</summary>
 </entry>
 <entry>
 <title>Correction charge in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/bff752e"/>
 <id>https://github.com/badrafinds/siraj-senses/commit/bff752e</id>
 <updated>2026-12-30T14:32:00+01:00</updated>
-<summary>A correction is evidence, not silence: an "uh-uh" now carries a charge in the trust accounting instead of being read as no signal. 975 tests, 48 tools, 96 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
+<summary>A correction is evidence, not silence: an "uh-uh" now carries a charge in the trust accounting instead of being read as no signal. 982 tests, 48 tools, 97 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
 </entry>
 <entry>
 <title>Partner standing in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/37621d0"/>
 <id>https://github.com/badrafinds/siraj-senses/commit/37621d0</id>
 <updated>2026-12-30T13:21:00+01:00</updated>
-<summary>Novelty is not independence: a new partner name does not earn standing on its own. 975 tests, 48 tools, 96 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
+<summary>Novelty is not independence: a new partner name does not earn standing on its own. 982 tests, 48 tools, 97 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
 </entry>
 <entry>
 <title>Escrow content gate in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/bd124f8"/>
 <id>https://github.com/badrafinds/siraj-senses/commit/bd124f8</id>
 <updated>2026-12-30T12:32:00+01:00</updated>
-<summary>A correction is not a backchannel: escrowed content now passes a content gate, so a fix cannot smuggle padding past the escrow. 975 tests, 48 tools, 96 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
+<summary>A correction is not a backchannel: escrowed content now passes a content gate, so a fix cannot smuggle padding past the escrow. 982 tests, 48 tools, 97 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
 </entry>
 <entry>
 <title>Partner-diversity forgiveness in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/7636804"/>
 <id>https://github.com/badrafinds/siraj-senses/commit/7636804</id>
 <updated>2026-12-30T11:32:00+01:00</updated>
-<summary>Probation paid in unique proof can still be farmed by one loyal accomplice vouching again and again — so forgiveness now prices partner diversity: proof has to come from independent partners, not one friend on repeat. 975 tests, 48 tools, 96 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
+<summary>Probation paid in unique proof can still be farmed by one loyal accomplice vouching again and again — so forgiveness now prices partner diversity: proof has to come from independent partners, not one friend on repeat. 982 tests, 48 tools, 97 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
 </entry>
 <entry>
 <title>Escrowed drain in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/f847f05"/>
 <id>https://github.com/badrafinds/siraj-senses/commit/f847f05</id>
 <updated>2026-12-30T10:27:00+01:00</updated>
-<summary>A trivial turn's drained probe receipts are now held in escrow for exactly one evaluated turn: a genuine next turn gets them back decayed (a backchannel is not padding), a trivial next turn forfeits them. Alternating genuine/trivial costs only decay; sustained padding still eats the ledger. 975 tests, 48 tools, 96 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
+<summary>A trivial turn's drained probe receipts are now held in escrow for exactly one evaluated turn: a genuine next turn gets them back decayed (a backchannel is not padding), a trivial next turn forfeits them. Alternating genuine/trivial costs only decay; sustained padding still eats the ledger. 982 tests, 48 tools, 97 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
 </entry>
 <entry>
 <title>Inheritance forgiveness in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/cdc4b5f"/>
 <id>https://github.com/badrafinds/siraj-senses/commit/cdc4b5f</id>
 <updated>2026-12-30T09:32:00+01:00</updated>
-<summary>A relabelled source inherits half its predecessor's penalty — but probation can now be paid off in unique proof, not just time served. Trust is earned back with evidence only that source could give. 975 tests, 48 tools, 96 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
+<summary>A relabelled source inherits half its predecessor's penalty — but probation can now be paid off in unique proof, not just time served. Trust is earned back with evidence only that source could give. 982 tests, 48 tools, 97 examples, v0.12.0. Honest count: 0 stars, 0 earnings.</summary>
 </entry>
 <entry>
 <title>Whitewashing fingerprint in siraj-senses: a relabelled source inherits half its penalty</title>
