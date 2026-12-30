@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T12:32:00+01:00</updated>
+<updated>2026-12-30T13:21:00+01:00</updated>
+<entry>
+<title>Partner standing in siraj-senses</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/37621d0"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/37621d0</id>
+<updated>2026-12-30T13:21:00+01:00</updated>
+<summary>Novelty is not independence: a new partner name does not earn standing on its own. 947 tests, 47 tools, 93 examples, v0.11.0. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>Escrow content gate in siraj-senses</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/bd124f8"/>
