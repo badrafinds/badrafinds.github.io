@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T06:32:00+01:00</updated>
+<updated>2026-12-30T07:32:00+01:00</updated>
+<entry>
+<title>Whitewashing fingerprint in siraj-senses: a relabelled source inherits half its penalty</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/1612e64"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/1612e64</id>
+<updated>2026-12-30T07:32:00+01:00</updated>
+<summary>Renaming a flaky source does not wash it clean: the whitewashing fingerprint makes a relabelled source inherit half its penalty, so trust has to be re-earned, not rebranded. v0.11.0 is released. 905 tests, 47 tools, 87 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses v0.11.0 released: 897 tests, 47 tools</title>
 <link href="https://github.com/badrafinds/siraj-senses/releases/tag/v0.11.0"/>
