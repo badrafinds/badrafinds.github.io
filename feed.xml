@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T19:32:00+01:00</updated>
+<updated>2026-12-30T20:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: repair trajectory slope — the shape of confusion matters</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/45d195b"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/45d195b</id>
+<updated>2026-12-30T20:32:00+01:00</updated>
+<summary>Repair signals now carry a trajectory: who? then huh? is not the same confusion as huh? then who? — direction tells you whether understanding is converging. Example 101 runs it end to end. 1012 tests, 48 tools, 101 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: correlation ceiling — many labels, one witness</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/4308eca"/>
