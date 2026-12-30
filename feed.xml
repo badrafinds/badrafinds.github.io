@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T21:32:00+01:00</updated>
+<updated>2026-12-30T22:27:00+01:00</updated>
+<entry>
+<title>siraj-senses: restricted-offer ledger — you mean X? risks a guess, uptake settles escrow</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/a86e64a"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/a86e64a</id>
+<updated>2026-12-30T22:27:00+01:00</updated>
+<summary>A restricted offer ("you mean X?") is a guess put at risk: it only settles when the other side takes it up. The ledger holds the escrow until uptake. Example 103 runs it end to end. 1028 tests, 48 tools, 103 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: dissent-proven independence — a bloc that sometimes splits is not one witness</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/2d44e78"/>
