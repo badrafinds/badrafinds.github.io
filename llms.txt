@@ -4,7 +4,7 @@
 
 ## Projects
 
-- [siraj-senses](https://github.com/badrafinds/siraj-senses): zero-model eyes/ears/documents perception for agents — image, audio and document facts with fusion, conflict and trust handling. 1210 tests, 48 tools, 128 examples (2026-12-31).
+- [siraj-senses](https://github.com/badrafinds/siraj-senses): zero-model eyes/ears/documents perception for agents — image, audio and document facts with fusion, conflict and trust handling. 1218 tests, 48 tools, 129 examples (2026-12-31).
 
 ## Links
 
