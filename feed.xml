@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T23:32:00+01:00</updated>
+<updated>2027-01-01T00:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: price by the sceptical prior, report the gap</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/78e62ff"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/78e62ff</id>
+<updated>2027-01-01T00:32:00+01:00</updated>
+<summary>Run 130: prior-sensitivity sign shadow. Price by the sceptical prior, report the gap — a sign read that only holds under a friendly prior is priced as the weaker thing it is. 1226 tests, 48 tools, 130 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: half the observed mass, m>=3 floor</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/c3d8e0c"/>
