@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T02:32:00+01:00</updated>
+<updated>2026-12-31T03:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: stratify before forgiving</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/7ce9f74"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/7ce9f74</id>
+<updated>2026-12-31T03:32:00+01:00</updated>
+<summary>Run 109: difficulty-stratified baseline. Pooled base rates mix easy and hard shared events, so hard-event failures were forgiving easy-event double faults. Expected coincidence is now summed per difficulty band, leave-pair-out. 1064 tests, 48 tools, 108 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: a rare repeat proves more than a common one</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/89ff849"/>
