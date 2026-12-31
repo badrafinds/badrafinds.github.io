@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T01:27:00+01:00</updated>
+<updated>2026-12-31T02:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: a rare repeat proves more than a common one</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/89ff849"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/89ff849</id>
+<updated>2026-12-31T02:32:00+01:00</updated>
+<summary>Run 108: rarity-weighted overlap. Two sources sharing a rare item is stronger evidence than sharing a common one, so overlap is weighted by surprise, not counted flat. 1057 tests, 48 tools, 107 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: coincidence you should expect anyway is not evidence</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/9776e80"/>
