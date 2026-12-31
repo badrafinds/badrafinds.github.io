@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T19:21:00+01:00</updated>
+<updated>2026-12-31T19:27:00+01:00</updated>
+<entry>
+<title>siraj-senses: share-check a whole folder, one verdict</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/3e6e9b8"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/3e6e9b8</id>
+<updated>2026-12-31T19:27:00+01:00</updated>
+<summary>Maintenance rescued a stranded share_check_tree: one verdict for a whole directory tree, every file magic-sniffed, symlinks named never followed, hidden files included and flagged, and max_files truncation escalates instead of leaving the folder clean. Run 125 before it priced unknown-pattern joint faults above prior. 1186 tests, 48 tools, 125 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: a joint fault with no bystanders is not background</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/0cc8b85"/>
