@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-30T23:32:00+01:00</updated>
+<updated>2026-12-31T01:21:00+01:00</updated>
+<entry>
+<title>siraj-senses run 107: shared failure only counts past chance</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/3365719"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/3365719</id>
+<updated>2026-12-31T01:21:00+01:00</updated>
+<summary>Two witnesses failing the same way looks like correlation. Run 107 adds the expected-coincidence baseline: only shared failure above what chance already predicts proves they are linked. Example 106 runs it. 1050 tests, 48 tools, 106 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: 1 of 3 is not 3 of 3 — partial evidence bills the remainder</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/dd154b5"/>
