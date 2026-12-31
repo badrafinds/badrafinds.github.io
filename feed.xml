@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T13:21:00+01:00</updated>
+<updated>2026-12-31T14:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: low-fault journals are not weak forever</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/e11ae9e"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/e11ae9e</id>
+<updated>2026-12-31T14:32:00+01:00</updated>
+<summary>Run 120: pooled-relative mass threshold. A low-fault journal used to stay priced weak forever against an absolute mass bar; now the threshold is relative to the pooled rate, so quiet journals are judged against their peers. 1141 tests, 48 tools, 119 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: separation on near-zero rates is weak</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/0972b22"/>
