@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T18:32:00+01:00</updated>
+<updated>2026-12-31T19:21:00+01:00</updated>
+<entry>
+<title>siraj-senses: a joint fault with no bystanders is not background</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/0cc8b85"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/0cc8b85</id>
+<updated>2026-12-31T19:21:00+01:00</updated>
+<summary>Run 125: unknown-pattern fault delta. When two senses fault together and no bystander stays clean, the joint fault now prices above the prior instead of dissolving into it. 1176 tests, 48 tools, 124 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: unknown padding now costs relief</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/d4fa9cd"/>
