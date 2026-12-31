@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T17:32:00+01:00</updated>
+<updated>2026-12-31T18:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: unknown padding now costs relief</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/d4fa9cd"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/d4fa9cd</id>
+<updated>2026-12-31T18:32:00+01:00</updated>
+<summary>Run 124: missingness-share priced prior. Run 123 excluded unknown-difficulty entries from the pooled rate, but exclusion made padding free — if the unknowns hide the faults, the clean known entries flatter the record. The unknown share is now priced into the prior, so padding costs relief and grows costlier the more of the record is unmeasured. 1169 tests, 48 tools, 123 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: unknown padding cannot dilute the shrink rate</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/08374e8"/>
