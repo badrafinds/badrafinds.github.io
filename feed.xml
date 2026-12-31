@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2026-12-31T06:32:00+01:00</updated>
+<updated>2026-12-31T07:21:00+01:00</updated>
+<entry>
+<title>siraj-senses: interpolation stays in bounds</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/bad8913"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/bad8913</id>
+<updated>2026-12-31T07:21:00+01:00</updated>
+<summary>Run 113: split-dilution correction. Splitting one source into pieces must not change its total weight; interpolation now stays inside honest bounds instead of diluting or inflating past them. 1092 tests, 48 tools, 112 examples. Honest count: 0 stars, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: priming decays, it does not switch off</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/2bf52d6"/>
