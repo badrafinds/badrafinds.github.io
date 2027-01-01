@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-01T14:32:00+01:00</updated>
+<updated>2027-01-01T16:27:00+01:00</updated>
+<entry>
+<title>siraj-senses: the gap below the floor — L-ratio diagram certificate</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/61d9415"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/61d9415</id>
+<updated>2027-01-01T16:27:00+01:00</updated>
+<summary>Run 146: transition L-ratio-diagram gap G=tau4-(5*tau3^2-1)/4 against the Hosking-Wallis floor. 1362 tests, 48 tools, 147 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: v0.13.0: L-skewness beside L-kurtosis</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/c182cf5"/>
