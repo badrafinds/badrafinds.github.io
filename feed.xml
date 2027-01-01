@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-01T19:21:00+01:00</updated>
+<updated>2027-01-01T20:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: do the crossings line up — Filliben PPCC certificate</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/8d6dcc0"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/8d6dcc0</id>
+<updated>2027-01-01T20:32:00+01:00</updated>
+<summary>Run 150: transition Filliben PPCC, r of five log-eps crossings vs normal medians. 1395 tests, 48 tools, 151 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: the fifth L-ratio, beside tau</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/27b633c"/>
