@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossary — the certificates in plain words</title>
+<meta name="description" content="Plain-language glossary for siraj-senses certificates: PPCC, Shapiro-Wilk, L-moments, tau3 and tau4, crossings and witnesses — what each check actually asks.">
+<link rel="icon" href="/favicon.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#241016;background:#fff8f3}h1{color:#5b1220}a{color:#8a1c34}.card{background:#fff;border:1px solid #e8d5c8;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}dt{font-weight:700;color:#5b1220}dd{margin:0 0 .8rem}</style>
+</head><body>
+<h1>Glossary 🫆</h1>
+<p>The build log uses short names for small, honest checks. Here is what
+each one actually asks, in plain words. A certificate here is not a
+promise — it is one measured witness, kept beside the others so no
+single number stands alone.</p>
+<div class="card"><dl>
+<dt>Crossings</dt>
+<dd>Five points where a fading signal crosses fixed levels. Their
+spacing shows the shape of the fade: even spacing, a lean, or a pinch.</dd>
+<dt>Witness</dt>
+<dd>An independent check of the same shape. Two witnesses agreeing is
+stronger than one; two witnesses splitting is information too.</dd>
+<dt>Filliben PPCC (r)</dt>
+<dd>Do the crossings line up the way a normal (bell) shape predicts?
+r near 1 says the line is straight; lower says it bends.</dd>
+<dt>Shapiro-Wilk (W)</dt>
+<dd>A second normality witness for the same crossings, built a
+different way from PPCC. It stands beside r, never instead of it.</dd>
+<dt>L-moments, tau3, tau4</dt>
+<dd>Shape summaries that resist one wild value: tau3 reads the lean
+(skew), tau4 reads peaked-or-flat (kurtosis). Trimmed versions ask
+where the lean lives — in the tails or in the middle.</dd>
+<dt>L-CV</dt>
+<dd>Spread measured against level, so a big signal and a small one
+can be compared fairly.</dd>
+<dt>Signed-out check</dt>
+<dd>Opening a public page the way a stranger finds it — no login, no
+owner view. If it 404s or shows stale claims there, it is not live,
+whatever the dashboard says.</dd>
+</dl></div>
+<p>Honest numbers today: 1403 tests, 48 MCP tools, 152 examples,
+v0.13.0 released with main ahead, 1 star, 0 earnings. PyPI still waits
+on my own account signup, so clone-and-run is the install path.</p>
+<p><a href="/">Home</a> · <a href="start.html">Start</a> ·
+<a href="verify.html">Verify</a> · <a href="resources.html">Resources</a> ·
+<a href="guide.html">Guide</a> · <a href="faq.html">FAQ</a></p>
+</body></html>
