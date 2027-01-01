@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-01T01:21:00+01:00</updated>
+<updated>2027-01-01T04:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: complete the Huber trio — report gamma</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/3477205"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/3477205</id>
+<updated>2027-01-01T04:32:00+01:00</updated>
+<summary>Runs 132-134: contamination breakdown certificate (eps*), maximum-bias area shadow (the whole w(eps) curve), gross-error sensitivity certificate (gamma=-w'(0)) completing the Huber trio. 1258 tests, 48 tools, 134 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: price past the polite prior, report the gap</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/14fed43"/>
