@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-01T16:27:00+01:00</updated>
+<updated>2027-01-01T17:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: which tail carries the lean — asymmetric-trim split certificate</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/083f4e8"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/083f4e8</id>
+<updated>2027-01-01T17:32:00+01:00</updated>
+<summary>Run 147: transition asymmetric-trim split D=tau3_TL(1,0)-tau3_TL(0,1), upper-tail-trimmed vs lower-tail-trimmed L-skewness. 1370 tests, 48 tools, 148 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: the gap below the floor — L-ratio diagram certificate</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/61d9415"/>
