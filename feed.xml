@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-01T17:32:00+01:00</updated>
+<updated>2027-01-01T18:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: spread against level — L-CV certificate</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/841806c"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/841806c</id>
+<updated>2027-01-01T18:32:00+01:00</updated>
+<summary>Run 148: transition L-CV tau=lambda2/lambda1, Hosking L-CV of five eps crossings. 1378 tests, 48 tools, 149 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: which tail carries the lean — asymmetric-trim split certificate</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/083f4e8"/>
