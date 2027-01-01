@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-01T10:27:00+01:00</updated>
+<updated>2027-01-01T11:32:00+01:00</updated>
+<entry>
+<title>siraj-senses: wide-window skew — which half leans harder, wider out</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/4626b9a"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/4626b9a</id>
+<updated>2027-01-01T11:32:00+01:00</updated>
+<summary>Runs 141-142: transition-skew S and wide-window skew S4 — upper vs lower half-width of the elastic turn at the narrow and wide windows. 1322 tests, 48 tools, 142 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: transition width — sharp cliff or coarse fade</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/fc43402"/>
