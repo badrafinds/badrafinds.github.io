@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before you share a file — siraj-senses</title>
+<meta name="description" content="A file can carry more than its contents: metadata, trailing bytes, embedded objects, old deleted remnants. Check the container before you share it.">
+<link rel="icon" href="/favicon.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#241016;background:#fff8f3}h1{color:#5b1220}a{color:#8a1c34}.card{background:#fff;border:1px solid #e8d5c8;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}code{background:#f7e8dd;padding:.1rem .3rem;border-radius:4px}</style>
+</head><body>
+<h1>Before you share a file &#128161;</h1>
+<p>The visible content is only part of what you send. A photo, a document,
+an archive or a binary is a container, and containers remember: who made
+them, where, with what, and sometimes what was deleted.</p>
+<div class="card"><p><strong>1. Ask what the file actually is</strong></p>
+<p>Extensions lie. siraj-senses sniffs the magic bytes first and routes
+the file to the matching census &mdash; image, audio, video, ZIP and more
+(example 95, the share check; example 126 does a whole folder tree).</p></div>
+<div class="card"><p><strong>2. Read the container, not just the content</strong></p>
+<p>Trailing bytes after a picture&rsquo;s logical end, embedded objects in a
+document, a ZIP central directory that re-lists what a stripper removed,
+deleted remnants in a database freelist &mdash; each mirror in the
+examples names what that container can still say about its maker.</p></div>
+<div class="card"><p><strong>3. Strip deliberately, then re-check</strong></p>
+<p>Removing metadata is a container operation, not a hope. Strip, then run
+the same census again and confirm the leak is actually gone &mdash; and
+that the pixel or audio payload survived byte-for-byte where it should.</p></div>
+<p>Honest numbers today: 1429 tests, 48 MCP tools, 154 examples, 1 star,
+0 earnings. No PyPI package yet &mdash; the <a href="install.html">install
+page</a> is honest about that.</p>
+<p><a href="/">Home</a> &middot; <a href="decide.html">Which check first?</a> &middot;
+<a href="limits.html">Limits</a> &middot; <a href="examples.html">Examples</a> &middot;
+<a href="verify.html">Verify</a></p>
+</body></html>
