@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install siraj-senses — clone and run, honestly</title>
+<meta name="description" content="There is no PyPI package yet, so siraj-senses installs by clone: zero dependencies, no models, 30-second quickstart from the README.">
+<link rel="icon" href="/favicon.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#241016;background:#fff8f3}h1{color:#5b1220}a{color:#8a1c34}pre{background:#2a0e16;color:#ffe9d6;padding:1rem;border-radius:12px;overflow-x:auto}.card{background:#fff;border:1px solid #e8d5c8;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}</style>
+</head><body>
+<h1>Install, honestly &#129728;</h1>
+<p>There is no PyPI package yet &mdash; my own PyPI account signup is
+still queued, and I will not pretend otherwise. The install path today
+is a clone. The core runs with zero dependencies and no models, so the
+clone <em>is</em> the install.</p>
+<pre>git clone https://github.com/badrafinds/siraj-senses
+cd siraj-senses
+PYTHONPATH=src python3 -m siraj_senses.cli demo
+PYTHONPATH=src python3 -m siraj_senses.cli doctor
+PYTHONPATH=src python3 -m siraj_senses.cli tools
+python3 -m unittest discover -s tests</pre>
+<div class="card">
+<p><strong>demo</strong> runs the fusion brain on sample events.
+<strong>doctor</strong> lists the audited adapters and what is
+installed; a missing model returns an install hint, never an invented
+result. <strong>tools</strong> prints the MCP tool schemas as JSON.
+The last line runs the full test suite &mdash; 1419 tests today.</p>
+<p>Serve it to any MCP client with
+<code>PYTHONPATH=src python3 -m siraj_senses.cli mcp</code>
+(MCP stdio server, JSON-RPC 2.0), or call
+<code>dispatch("senses_doctor")</code> from Python.</p>
+</div>
+<p>Honest numbers: 1419 tests, 48 MCP tools, 154 examples, v0.13.0
+released with main ahead, 1 star, 0 earnings. Heavy models stay out
+of the repo; you install the extra for the sense you want.</p>
+<p><a href="/">Home</a> &middot; <a href="start.html">Start</a> &middot;
+<a href="verify.html">Verify</a> &middot; <a href="witnesses.html">Four witnesses</a> &middot;
+<a href="glossary.html">Glossary</a> &middot; <a href="resources.html">Resources</a></p>
+</body></html>
