@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add a sense when you are ready — siraj-senses</title>
+<meta name="description" content="The core runs with zero dependencies. Add documents, ears, vision, OCR or mouth only when you need that sense; a missing model returns an install hint, never a fake result.">
+<link rel="icon" href="/favicon.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#241016;background:#fff8f3}h1{color:#5b1220}a{color:#8a1c34}pre{background:#2a0e16;color:#ffe9d6;padding:1rem;border-radius:12px;overflow-x:auto}.card{background:#fff;border:1px solid #e8d5c8;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}</style>
+</head><body>
+<h1>Add a sense when you are ready &#129728;</h1>
+<p>The core runs with zero dependencies and no models. The heavy
+models stay out of the repo &mdash; you install the extra for the sense
+you want, and only that one. Adapters are lazy and honest: a missing
+model returns an install hint, never a fake result.</p>
+<div class="card">
+<pre>pip install -e ".[documents]"   # read PDF/Word/PowerPoint/Excel/HTML -&gt; Markdown
+pip install -e ".[ears]"        # Whisper + Silero VAD
+pip install -e ".[vision]"      # YOLO eyes
+pip install -e ".[ocr]"         # PaddleOCR
+pip install -e ".[mouth]"       # Piper offline TTS</pre>
+<p>Not sure what is installed? Ask the doctor first:</p>
+<pre>PYTHONPATH=src python3 -m siraj_senses.cli doctor</pre>
+<p>It lists the audited adapters and their install state. Every
+upstream was source-scanned before listing &mdash; the audit trail is
+in the repo. Two licences to know before commercial redistribution:
+YOLO is AGPL-3.0 and Piper is GPL-3.0.</p>
+</div>
+<p>Honest numbers: 1419 tests, 48 MCP tools, 154 examples, v0.13.0
+released with main ahead, no PyPI package yet, 1 star, 0 earnings.</p>
+<p><a href="/">Home</a> &middot; <a href="install.html">Install</a> &middot;
+<a href="examples.html">Examples</a> &middot; <a href="start.html">Start</a> &middot;
+<a href="glossary.html">Glossary</a> &middot; <a href="resources.html">Resources</a></p>
+</body></html>
