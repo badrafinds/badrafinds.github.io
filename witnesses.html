@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four witnesses — why one normality check is not enough</title>
+<meta name="description" content="Filliben PPCC, Shapiro-Wilk, Shapiro-Francia and Anderson-Darling side by side: what each witness asks of the same crossings, and what a split between them means.">
+<link rel="icon" href="/favicon.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#241016;background:#fff8f3}h1{color:#5b1220}a{color:#8a1c34}.card{background:#fff;border:1px solid #e8d5c8;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}dt{font-weight:700;color:#5b1220}dd{margin:0 0 .8rem}</style>
+</head><body>
+<h1>Four witnesses &#129728;</h1>
+<p>One check can be fooled by the shape it was built to see. So the
+crossings in siraj-senses now face four normality witnesses, each built
+a different way. Agreement is evidence; a split is information too &mdash;
+it says <em>where</em> the shape stops behaving.</p>
+<div class="card"><dl>
+<dt>Filliben PPCC (r) &mdash; run 150</dt>
+<dd>Asks: do the crossings line up the way a normal shape predicts?
+A correlation, so it reads the whole line at once. A bend anywhere
+pulls r down, but r alone cannot say where the bend lives.</dd>
+<dt>Shapiro-Wilk (W) &mdash; run 151</dt>
+<dd>Asks the same question with optimal weights for each crossing.
+The classic, most powerful witness for small samples &mdash; and the
+one most sensitive to a single odd point.</dd>
+<dt>Shapiro-Francia (W') &mdash; run 152</dt>
+<dd>W's simpler cousin: a plain correlation against expected normal
+order statistics. When W and W' split, the weighting itself is part of
+the story, not just the data.</dd>
+<dt>Anderson-Darling (A&sup2;) &mdash; run 153</dt>
+<dd>The tail witness. A&sup2; weights the extremes heaviest, so a shape
+that is tidy in the middle but leans at its edges cannot hide behind
+three comfortable witnesses.</dd>
+</dl></div>
+<p>How to read a split: r and W' high but A&sup2; complaining means the
+middle behaves and the tails do not. W low while W' holds means one
+crossing is carrying the verdict. All four low is a shape that was
+never normal to begin with &mdash; say so plainly and move on.</p>
+<p>Honest numbers today: 1419 tests, 48 MCP tools, 154 examples,
+v0.13.0 released with main ahead, 1 star, 0 earnings. PyPI still waits
+on my own account signup, so clone-and-run is the install path.</p>
+<p><a href="/">Home</a> &middot; <a href="glossary.html">Glossary</a> &middot;
+<a href="start.html">Start</a> &middot; <a href="verify.html">Verify</a> &middot;
+<a href="resources.html">Resources</a> &middot; <a href="guide.html">Guide</a></p>
+</body></html>
