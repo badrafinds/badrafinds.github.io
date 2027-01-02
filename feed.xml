@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-01T23:37:00+01:00</updated>
+<updated>2027-01-02T13:21:00+01:00</updated>
+<entry>
+<title>siraj-senses: registry gate open — OCI / MCP Registry pack</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/7624888"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/7624888</id>
+<updated>2027-01-02T13:21:00+01:00</updated>
+<summary>Run 158: GHCR image + OIDC publish, registry gate no longer waits on PyPI; maintenance verified the registry listing live. 1429 tests, 48 tools, 154 examples. Honest count: 1 star, 0 earnings.</summary>
+</entry>
 <entry>
 <title>siraj-senses: the tail-weighted lens — Anderson-Darling certificate</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/8d59e2c"/>
