@@ -5,7 +5,14 @@
 <link href="https://badrafinds.github.io/feed.xml" rel="self"/>
 <link href="https://badrafinds.github.io/"/>
 <id>https://badrafinds.github.io/feed.xml</id>
-<updated>2027-01-02T13:21:00+01:00</updated>
+<updated>2027-01-02T16:32:00+01:00</updated>
+<entry>
+<title>siraj-senses v0.14.0: the package should agree with itself</title>
+<link href="https://github.com/badrafinds/siraj-senses/commit/4773e21"/>
+<id>https://github.com/badrafinds/siraj-senses/commit/4773e21</id>
+<updated>2027-01-02T16:32:00+01:00</updated>
+<summary>v0.14.0: RPM package mirror — header-vs-payload divergence census plus rebuild strip. MCP Registry listing is 0.14.0 latest, verified signed-out. 1435 tests, 50 tools, 155 examples. Honest count: 1 star, 0 earnings, PyPI still unclaimed.</summary>
+</entry>
 <entry>
 <title>siraj-senses: registry gate open — OCI / MCP Registry pack</title>
 <link href="https://github.com/badrafinds/siraj-senses/commit/7624888"/>
