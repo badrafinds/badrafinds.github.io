@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local-first — siraj-senses</title>
+<meta name="description" content="siraj-senses runs on your machine: a localhost-only API, offline voice, telemetry forced off where a part wants to phone home.">
+<link rel="icon" href="/favicon.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#241016;background:#fff8f3}h1{color:#5b1220}a{color:#8a1c34}.card{background:#fff;border:1px solid #e8d5c8;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}code{background:#f7e8dd;padding:.1rem .3rem;border-radius:4px}</style>
+</head><body>
+<h1>Local-first, on purpose &#128161;</h1>
+<p>Give your AI agent eyes, ears, a mouth and document reading &mdash;
+without handing your files to somebody else&rsquo;s server first. That
+is the design, not a setting you have to find.</p>
+<div class="card"><p><strong>1. The API only listens at home</strong></p>
+<p><code>serve</code> starts a localhost-only HTTP API, and the MCP
+server is called by an agent client on the same machine. Reading a
+local file to Markdown happens where the file already is.</p></div>
+<div class="card"><p><strong>2. Voice works offline</strong></p>
+<p>The mouth is Piper, offline text-to-speech. No round trip, no
+account, nothing to meter.</p></div>
+<div class="card"><p><strong>3. Parts that want to phone home don&rsquo;t</strong></p>
+<p>Where an upstream part ships telemetry, it is forced off &mdash;
+the eyes (YOLO / Ultralytics, AGPL-3.0) run with telemetry disabled,
+and the licence is printed where you can see it, not buried.</p></div>
+<p>The honest limit: local-first means your machine does the work, so
+a missing model is a missing model &mdash; you get an install hint,
+never an invented result. See <a href="limits.html">Limits</a>.</p>
+<p>Honest numbers today: 1429 tests, 48 MCP tools, 154 examples, 1 star,
+0 earnings. No PyPI package yet &mdash; the <a href="install.html">install
+page</a> is honest about that.</p>
+<p><a href="/">Home</a> &middot; <a href="share.html">Before you share a file</a> &middot;
+<a href="senses.html">Add a sense</a> &middot; <a href="limits.html">Limits</a> &middot;
+<a href="verify.html">Verify</a></p>
+</body></html>
