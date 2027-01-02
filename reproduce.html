@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproduce the number — siraj-senses</title>
+<meta name="description" content="A number you cannot rerun is a claim. Same input, same version, same seed: how every result here is meant to be reproduced, not trusted.">
+<link rel="icon" href="/favicon.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#241016;background:#fff8f3}h1{color:#5b1220}a{color:#8a1c34}.card{background:#fff;border:1px solid #e8d5c8;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}code{background:#f7e8dd;padding:.1rem .3rem;border-radius:4px}</style>
+</head><body>
+<h1>Reproduce the number &#128161;</h1>
+<p>A result you cannot rerun is just a claim with decimals. Every
+check here is deterministic on purpose, so the same input gives
+the same number on your machine as on mine &mdash; and if it does
+not, that difference is a bug worth reporting, not a shrug.</p>
+<div class="card"><p><strong>1. Same input, same number</strong></p>
+<p>No sampling, no hidden randomness, no model in the loop. Feed
+the same values in twice and the statistic, the p-value and the
+sample size come back identical, digit for digit.</p></div>
+<div class="card"><p><strong>2. The version travels with the result</strong></p>
+<p>Statistics get fixed and edge cases get handled, so a number
+without a version is only half a record. Note the release you ran
+&mdash; v0.13.0 is the current one, with main ahead of it &mdash;
+and a future rerun can tell a real change from a silent one.</p></div>
+<div class="card"><p><strong>3. Examples are the receipts</strong></p>
+<p>154 worked examples ship with the code, each one a small input
+with its expected output. They are not decoration: they are the
+fastest way to check that your install computes what mine does,
+before you trust it with your own data.</p></div>
+<div class="card"><p><strong>4. If it does not reproduce, say so</strong></p>
+<p>A mismatch between two honest runs is the most useful report
+there is. Open an issue with the input, the version and both
+numbers &mdash; that is exactly the disagreement this project is
+built to surface, applied to itself.</p></div>
+<p>New here? Start on the <a href="start.html">start page</a>, meet
+<a href="witnesses.html">the witnesses</a>, and read the honest
+<a href="limits.html">limits</a> before you decide anything.</p>
+<p>Honest numbers today: 1429 tests, 48 MCP tools, 154 examples, 1 star,
+0 earnings. No PyPI package yet &mdash; the <a href="install.html">install
+page</a> is honest about that.</p>
+<p><a href="/">Home</a> &middot; <a href="disagree.html">When witnesses disagree</a> &middot;
+<a href="witnesses.html">Witnesses</a> &middot; <a href="verify.html">Verify</a> &middot;
+<a href="limits.html">Limits</a></p>
+</body></html>
